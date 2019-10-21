@@ -2,7 +2,7 @@
 
 This is intended to be a quick reference guide for using the WebSocket demo.
 
-**Note:** *Currently, only the Chrome dev tools are supported*
+>*Currently, websocket responses can only be viewed in Chrome and the Firefox v71 (developer client).*
 
 1. Open dev tools (F12).
 2. Navigate to the 'Network' tab.
@@ -11,7 +11,9 @@ This is intended to be a quick reference guide for using the WebSocket demo.
 5. Type your message in the text field.
 6. Click the 'Send Message' button.
 
-You should see the string sent to the server and then echoed back to you.
+>**Note:** You may need to refresh your browser after opening the network tab.
+
+If everything worked correctly, you should see a message sent to the server and then echoed back to you.
 
 ## Additional Comments
 
